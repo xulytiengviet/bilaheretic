@@ -1,3 +1,17 @@
+# BilaHeretic — Sovereign AI Lab
+
+Native local-first research edition (v0.1.0-alpha). Vietnamese-oriented open research into model behavior, reproducibility and computational autonomy. Rust audit, Go local chat, C/C++ inference via llama.cpp, JavaScript interface. No mandatory cloud provider. No Python in the new native runtime.
+
+**[Website / GitHub Pages](https://xulytiengviet.github.io/bilaheretic/) · [Native installation and audit guide](native/README.md)**
+
+The upstream repository p-e-w/heretic is archived; this independent repository is not the official successor. The original Python source remains for historical provenance under its existing AGPL-3.0 license. The native edition is not a port of the weight-editing algorithm and makes no claim of unrestricted responses or safety bypass. Model weights and inference backend are independently provisioned.
+
+Original upstream snapshot: [cd315cb](https://github.com/p-e-w/heretic/tree/cd315cbceb0232755a1e4402ac42a5ffb10398e1). In recognition of Philipp Emanuel Weidmann's contributions.
+
+---
+
+## Historical upstream README (preserved verbatim below)
+
 # THIS REPOSITORY HAS BEEN ARCHIVED. See https://github.com/p-e-w/heretic/issues/601 for more information.
 
 <div align="center">
